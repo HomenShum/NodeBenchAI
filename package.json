@@ -324,7 +324,7 @@
     "cors": "^2.8.5",
     "d3": "^7.9.0",
     "docx": "^9.6.1",
-    "dompurify": "^3.4.11",
+    "dompurify": "^3.5.1",
     "dotenv": "^16.6.1",
     "embla-carousel-react": "^8.6.0",
     "express": "^5.1.0",
