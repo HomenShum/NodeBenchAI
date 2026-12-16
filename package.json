@@ -435,7 +435,7 @@
     "tsx": "^4.20.6",
     "typescript": "5.9.3",
     "typescript-eslint": "^8.24.1",
-    "vite": "^8.0.10",
+    "vite": "^8.4.4",
     "vite-imagetools": "^9.0.2",
     "vite-plugin-pwa": "^1.2.0",
     "vitest": "^4.1.11",
