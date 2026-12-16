@@ -2479,3 +2479,9 @@ This enables MCP hosts to display category badges, sort by phase, and route to m
 The `critter_check` tool is an intentionality checkpoint — "the accountability partner that wants to know everything." It scores agent responses against 10 checks for circular reasoning, vague audience, empty rationale, deference patterns, buzzwords, hedging, and repetitive padding. Verdicts: proceed (≥70), reconsider (40-69), stop (<40). In the `core` preset. Persists to SQLite `critter_checks` table.
 
 **→ Quick Refs:** `critterTools.ts` (10 checks, v2 calibrated scoring), `critterCalibrationEval.ts` (19 scenarios, 100% pass)
+
+## Portfolio visual handoffs
+
+For user-facing work and release claims, link the stable task-board card and show the actual behavior change. For UI changes use a `[UI]` PR title, put matched before/after app captures in the PR body, caption the difference, and record exact builds, environment, role, fixture, route, viewport and the linked receipt. Mark illustrative or missing proof honestly. For backend/docs-only work, use a relevant contract check, trace, or reproducible result instead of screenshots. Keep private evidence out of public submissions.
+
+See the [shared visual handoff standard](https://github.com/HomenShum/BetterPRHandoff/blob/c05e7919ec261bd92071a56840577eb282720c9e/references/visual-handoff.md) for task boards, PRs, cloud-code artifacts, HTML and Notion.
