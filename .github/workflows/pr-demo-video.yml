@@ -49,7 +49,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version-file: ".nvmrc"
           # NOTE: `cache: npm` removed — package-lock.json is gitignored
           # in this repo, so the action fails with "lock file not found".
 
