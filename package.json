@@ -341,7 +341,7 @@
     "motion": "^12.42.2",
     "nanoid": "^6.0.0",
     "openai": "^5.8.2",
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.1",
     "prismjs": "^1.30.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
